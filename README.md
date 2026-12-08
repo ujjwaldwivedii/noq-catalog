@@ -86,5 +86,3 @@ That's it! You can now explore the NoQs food menu.
 This project is open-source and available for learning and personal development.
 
 ---
-
-**Made with ❤️ for a better food ordering experience.**
